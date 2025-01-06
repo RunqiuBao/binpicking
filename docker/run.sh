@@ -10,8 +10,8 @@ docker run -it \
     --volume="/home/runqiu/datasets:/root/data:rw" \
     --volume="/usr/local:/usr/local" \
     --gpus all \
-    -p 50002:50002 \
-    --name=env_binpicking \
+    -p 192.168.0.180:50001-50003:50001-50003 \
+    --name=env_ur3eonly \
     env_rosnoetic_cuda126_ur3e \
     bash
 echo "done"
