@@ -1,3 +1,6 @@
 [submodule "src/base_control"]
 	path = src/base_control
 	url = git@github.com:RunqiuBao/ur_controller.git
+[submodule "src/moveit_detector_node"]
+	path = src/moveit_detector_node
+	url = git@github.com:RunqiuBao/moveit_detector_node.git
